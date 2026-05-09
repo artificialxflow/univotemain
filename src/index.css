@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-uni-blue: #2563eb; /* blue-600 */
+  --color-uni-blue-dark: #1d4ed8; /* blue-700 */
+  --color-uni-success: #10b981; /* emerald-500 */
+  --color-uni-warning: #f59e0b; /* amber-500 */
+  --color-uni-bg: #f8fafc; /* slate-50 */
+  --color-uni-card: #ffffff;
+  --color-uni-border: #e2e8f0; /* slate-200 */
+  --color-uni-text-main: #0f172a; /* slate-900 */
+  --color-uni-text-muted: #64748b; /* slate-500 */
+}
+
+@layer base {
+  html {
+    direction: rtl;
+    font-family: var(--font-sans);
+    background-color: var(--color-uni-bg);
+    color: var(--color-uni-text-main);
+  }
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--color-uni-border);
+}
+
+.card-slate {
+  background: white;
+  border: 1px solid var(--color-uni-border);
+  border-radius: 0.75rem; /* rounded-xl */
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); /* shadow-sm */
+}
+
+.card-slate-hover {
+  transition: all 0.2s ease-in-out;
+}
+
+.card-slate-hover:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* shadow-md */
+  border-color: #cbd5e1; /* slate-300 */
+}
+
+.soft-shadow {
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+}
